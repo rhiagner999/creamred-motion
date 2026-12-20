@@ -186,6 +186,15 @@
 | `ev-04-endcard.jpg` | DhJqNUohhV3 | 45.0 ث | الإند كارد: شعار + الهاندل + بلّة «علّق: موشن» + «ورح أبعثلك الرابط عالخاص.» + دايرة هافتون وقوس أحمر |
 | `ev-05-question-beat.jpg` | Dg5G7fyvEvz | 16.8 ث | الموك أب (لابتوب على خلفية سحاب) مع تيرمنال حقيقي جواه |
 
+
+<p>
+<img src="ev-01-cream-headline.jpg" width="300">
+<img src="ev-02-dark-glow.jpg" width="300">
+<img src="ev-03-cards-halftone.jpg" width="220">
+<img src="ev-04-endcard.jpg" width="220">
+<img src="ev-05-question-beat.jpg" width="300">
+</p>
+
 ## 12. كيف تتحقق بنفسك
 
 كل فيديو في الجدول عنده كود الريل؛ الرابط `instagram.com/ihsanalapsi.dev/reel/<CODE>/`. القياسات كلها بتتعاد بأمر واحد:
