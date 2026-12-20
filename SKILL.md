@@ -94,7 +94,7 @@ Rules: one accent per video. The accent is allowed on exactly three kinds of thi
 ## Layout grammar
 
 - **Centre axis, one group at a time.** A beat shows one idea: one card + one line, or two stacked cards + one line. Vertical position sits between 30 % and 60 % of the frame.
-- **Cards** are the recurring prop: rounded 40–60 px, soft wide shadow, stacked in perspective (3–6 cards), flying in from one side and settling, or rotating as a slow carousel. A card carries a real screenshot or a real UI built in the renderer — never a generic placeholder.
+- **Cards** are the recurring prop: rounded 40–60 px, soft wide shadow, tilted in perspective, flying in from one side and settling — or arranged in a slow ring around the headline (measured: 9 tilted cards in a ring in the 12.7 s teaser). A card carries a real screenshot or a real UI built in the renderer — never a generic placeholder.
 - **Persistent motifs**, at least one per video: red halftone dot circle, thin red arcs (1–2 px), a plus-sign micro-grid on the background, a 12-ray starburst, small scattered red dots, and the author's logo mark as a bottom-left watermark.
 - **Pill badges:** white Arabic on red, fully rounded, 3–6 words, used for the keyword and for category labels.
 - **A drawn cursor/hand** appears whenever a UI is being used, and only then.
@@ -105,7 +105,7 @@ Rules: one accent per video. The accent is allowed on exactly three kinds of thi
 ## Motion grammar
 
 - **Entrance:** 200–400 ms, scale 0.92→1 with opacity 0→1, or a slide from one side with a small overshoot; then hold absolutely still.
-- **Text reveal:** line by line, or word by word when the VO stresses the words; typing effect only for prompt/terminal text inside a card.
+- **Text reveal:** line by line, or word by word when the VO stresses the words; typing effect only for prompt/terminal text inside a card. A two-line headline often switches colour on the second line — ink first, accent red second (measured: «مهارات» / «الأمن السيبراني»).
 - **Camera:** one slow push (100 %→105 %) across a section. Never shake, never handheld.
 - **Backgrounds never freeze:** halftone and arcs drift 2–4 px/s behind everything, so a held frame still feels alive.
 - **Beat length:** 1.5–3 s per text beat in talking sections (measured: 13–21 cuts/min with 2.3–4.4 s average shot).
@@ -154,8 +154,8 @@ Measured beat map of a 46.5 s reel:
 
 ## CTA and end card
 
-- The CTA is always a **keyword pill**: `علق «موشن»` (or the campaign word), with a comment icon and a cursor.
-- Followed by one line: `رح أبعثلك الرابط عالخاص`.
+- The CTA is always a **keyword pill**: `علّق` + the campaign word (`علّق: موشن` / `علق «موشن»` — the punctuation varies, the pill does not), with a comment icon and a cursor.
+- Followed by one line: `ورح أبعثلك الرابط عالخاص.`
 - The end card is the same in every video: logo mark, handle under it, keyword pill, on cream, held 1.3–3.0 s.
 
 ---
